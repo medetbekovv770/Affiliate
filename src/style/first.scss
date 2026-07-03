@@ -1,0 +1,54 @@
+.container{
+  max-width: 1150px;
+  max-height: 486px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.first{
+  padding: 60px 145px 80px 145px;
+
+
+  &__right{
+    position: absolute;
+    right: 1px;
+    top: 10px;
+  }
+
+  &__title{
+    color: #10843F;
+    font-family: Raleway, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+  }
+
+  &__title2{
+    font-family: Bitter, sans-serif;
+    font-weight: 400;
+    font-size: 47px;
+    line-height: 52px;
+  }
+
+  &__title3{
+    font-family: Raleway, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  &__btn{
+    color: white;
+    background-color: #17A550;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    padding: 15px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+
+

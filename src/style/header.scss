@@ -1,0 +1,27 @@
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.header {
+  padding: 20px 0;
+
+  &__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+  }
+
+
+  &__item{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+  }
+}
