@@ -49,9 +49,7 @@
 
 .container {
   max-width: 1150px;
-  max-height: 486px;
   margin: 0 auto;
-  position: relative;
 }
 
 .first {
@@ -59,8 +57,8 @@
 }
 .first__right {
   position: absolute;
-  right: 1px;
-  top: 10px;
+  right: 400px;
+  top: 170px;
 }
 .first__title {
   color: #10843F;
@@ -103,6 +101,15 @@
 .second__image {
   position: relative;
   padding: 0 0 20px 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-column-gap: 40px;
+     -moz-column-gap: 40px;
+          column-gap: 40px;
 }
 .second__left {
   padding: 0 40px 9px 0;
@@ -119,6 +126,15 @@
   font-weight: 400;
   font-size: 15px;
   line-height: 20px;
+}
+.second__right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
 }
 .second .box1 {
   display: -webkit-box;
@@ -150,8 +166,6 @@
   font-size: 18px;
   line-height: 25px;
 }
-.second__right {
-  position: absolute;
-  left: 600px;
-  top: 1px;
+.second .second__image4 {
+  padding: 35px 0 0 0;
 }

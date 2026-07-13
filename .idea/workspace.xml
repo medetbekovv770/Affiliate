@@ -5,31 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="aadb56e7-5d7e-4d54-bd61-9a411208011e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/prepros.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Blog.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Buying.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Frame 1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Frame 3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Frame 4.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Frame.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE 1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE 2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE 3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE girl.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Reviews.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/Sign.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/style/first.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/style/header.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/style/header.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/style/second.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/style/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/style/style.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE5.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/style/first.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/style/first.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/style/second.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/style/second.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/style/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/style/style.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -99,7 +80,11 @@
       <workItem from="1782902467762" duration="4626000" />
       <workItem from="1783073817739" duration="3932000" />
       <workItem from="1783077950858" duration="77000" />
-      <workItem from="1783078043585" duration="314000" />
+      <workItem from="1783078043585" duration="2337000" />
+      <workItem from="1783332485178" duration="782000" />
+      <workItem from="1783683853651" duration="801000" />
+      <workItem from="1783744806264" duration="15000" />
+      <workItem from="1783941087365" duration="2191000" />
     </task>
     <servers />
   </component>

@@ -1,18 +1,15 @@
 .container{
   max-width: 1150px;
-  max-height: 486px;
   margin: 0 auto;
-  position: relative;
 }
 
 .first{
   padding: 60px 145px 80px 145px;
 
-
   &__right{
     position: absolute;
-    right: 1px;
-    top: 10px;
+    right: 400px;
+    top: 170px;
   }
 
   &__title{

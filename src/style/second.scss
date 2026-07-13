@@ -11,6 +11,10 @@
   &__image{
     position: relative;
     padding: 0 0 20px 0;
+
+    display: flex;
+    align-items: center;
+    column-gap: 40px;
   }
 
   &__left{
@@ -33,6 +37,11 @@
     line-height: 20px;
   }
 
+  &__right{
+    display: flex;
+    flex-direction: column;
+  }
+
   .box1{
     display: flex;
     margin-bottom: 20px;
@@ -43,7 +52,6 @@
   }
   .box3{
     display: flex;
-
   }
   &__title3{
        padding: 50px 39px 50px 15px;
@@ -55,9 +63,8 @@
        line-height: 25px;
      }
 
-  &__right{
-    position: absolute;
-    left: 600px;
-    top: 1px;
+
+  .second__image4{
+    padding: 35px 0 0 0 ;
   }
 }
