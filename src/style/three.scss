@@ -1,0 +1,25 @@
+.three{
+  padding: 0 0 100px 0;
+  position: relative;
+
+  .box{
+    display: flex;
+    justify-content: space-between;
+
+  }
+
+
+
+  &__btn{
+    color: white;
+    background-color: #17A550;
+    padding:  15px 15px;
+    border-radius: 5px;
+    border: none;
+    font-family: Raleway, sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+
+  }
+
+}

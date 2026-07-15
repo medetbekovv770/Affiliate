@@ -5,12 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="aadb56e7-5d7e-4d54-bd61-9a411208011e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/assets/IMAGE5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/Frame5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/style/three.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/style/first.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/style/first.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/style/second.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/style/second.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/style/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/style/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/style/style.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/style/style.scss" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,6 +34,9 @@
     <option name="stateVersion" value="1" />
   </component>
   <component name="ProjectId" id="3Ffb6c8RxHGvqE2nNNY5zQAoEP3" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -84,7 +89,9 @@
       <workItem from="1783332485178" duration="782000" />
       <workItem from="1783683853651" duration="801000" />
       <workItem from="1783744806264" duration="15000" />
-      <workItem from="1783941087365" duration="2191000" />
+      <workItem from="1783941087365" duration="2550000" />
+      <workItem from="1784110641125" duration="68000" />
+      <workItem from="1784110719320" duration="4916000" />
     </task>
     <servers />
   </component>

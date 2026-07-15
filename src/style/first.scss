@@ -6,11 +6,12 @@
 .first{
   padding: 60px 145px 80px 145px;
 
-  &__right{
-    position: absolute;
-    right: 400px;
-    top: 170px;
+  .first__image{
+    display: flex;
+    justify-content: space-between;
   }
+
+
 
   &__title{
     color: #10843F;

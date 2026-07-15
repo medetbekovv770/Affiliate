@@ -55,10 +55,13 @@
 .first {
   padding: 60px 145px 80px 145px;
 }
-.first__right {
-  position: absolute;
-  right: 400px;
-  top: 170px;
+.first .first__image {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
 }
 .first__title {
   color: #10843F;
@@ -167,5 +170,28 @@
   line-height: 25px;
 }
 .second .second__image4 {
-  padding: 35px 0 0 0;
+  padding: 35px 0 100px 0;
+}
+
+.three {
+  padding: 0 0 100px 0;
+  position: relative;
+}
+.three .box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.three__btn {
+  color: white;
+  background-color: #17A550;
+  padding: 15px 15px;
+  border-radius: 5px;
+  border: none;
+  font-family: Raleway, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
 }
