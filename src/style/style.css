@@ -175,15 +175,17 @@
 
 .three {
   padding: 0 0 100px 0;
-  position: relative;
 }
 .three .box {
+  background: url("../assets/IMAGE 3.png") center/cover, no-repeat;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-pack: justify;
       -ms-flex-pack: justify;
           justify-content: space-between;
+  padding: 31px 40px 31px 30px;
+  border-radius: 10px;
 }
 .three__btn {
   color: white;
@@ -191,6 +193,41 @@
   padding: 15px 15px;
   border-radius: 5px;
   border: none;
+  font-family: Raleway, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+.four__title {
+  padding: 0 0 33px 0;
+  font-family: Bitter, sans-serif;
+  font-weight: 400;
+  font-size: 38px;
+}
+.four__product {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-column-gap: 40px;
+     -moz-column-gap: 40px;
+          column-gap: 40px;
+}
+.four__box {
+  padding: 0 0 80px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+.four__title1 {
+  padding: 24px 39px 13px 25px;
+  font-family: Bitter, sans-serif;
+  font-weight: 400;
+  font-size: 30px;
+}
+.four__text {
+  padding: 0 0 0 25px;
   font-family: Raleway, sans-serif;
   font-weight: 400;
   font-size: 15px;

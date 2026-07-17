@@ -1,11 +1,13 @@
 .three{
   padding: 0 0 100px 0;
-  position: relative;
+
 
   .box{
+    background: url("../assets/IMAGE 3.png") center/cover, no-repeat;
     display: flex;
     justify-content: space-between;
-
+    padding: 31px 40px 31px 30px;
+  border-radius: 10px;
   }
 
 
